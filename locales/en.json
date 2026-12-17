@@ -1,6 +1,8 @@
 {
   "errors": {
-    "offline": "Device Offline"
+    "offline": "Device Offline",
+    "pair_unauthorized": "SmartThings did not accept this token. Create a new token in the SmartThings console with all Applications permissions enabled, and paste it here.",
+    "pair_forbidden": "SmartThings did not allow this token to set up the connection. In the SmartThings console, create a new token with all Applications permissions enabled and try again. If this keeps happening, your SmartThings account may not have access to this feature."
   },
   "samsung_washer_current_job_state": {
     "airWash": "Air Wash",

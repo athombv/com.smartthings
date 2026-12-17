@@ -1,6 +1,8 @@
 {
   "errors": {
-    "offline": "Enheten er frakoblet"
+    "offline": "Enheten er frakoblet",
+    "pair_unauthorized": "SmartThings godtok ikke dette tokenet. Opprett et nytt token i SmartThings-konsollen med alle Applications-tillatelser slått på, og lim det inn her.",
+    "pair_forbidden": "SmartThings tillot ikke dette tokenet å sette opp tilkoblingen. Opprett et nytt token i SmartThings-konsollen med alle Applications-tillatelser slått på, og prøv igjen. Hvis dette fortsetter, har SmartThings-kontoen din kanskje ikke tilgang til denne funksjonen."
   },
   "samsung_washer_current_job_state": {
     "airWash": "Luftvask",
