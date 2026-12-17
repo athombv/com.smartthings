@@ -85,5 +85,8 @@
   },
   "4.0.1": {
     "en": "Switched from Server-Sent Events to Webhooks."
+  },
+  "4.0.2": {
+    "en": "Improved connecting a SmartThings account and pairing error messages"
   }
 }
