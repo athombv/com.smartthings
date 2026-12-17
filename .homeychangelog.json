@@ -88,5 +88,8 @@
   },
   "4.0.2": {
     "en": "Improved connecting a SmartThings account and pairing error messages"
+  },
+  "4.0.3": {
+    "en": "Fixed webhook registration issues"
   }
 }
