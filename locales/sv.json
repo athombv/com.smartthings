@@ -1,6 +1,8 @@
 {
   "errors": {
-    "offline": "Enheten är offline"
+    "offline": "Enheten är offline",
+    "pair_unauthorized": "SmartThings godkände inte denna token. Skapa en ny token i SmartThings-konsolen med alla Applications-behörigheter aktiverade och klistra in den här.",
+    "pair_forbidden": "SmartThings tillät inte denna token att konfigurera anslutningen. Skapa en ny token i SmartThings-konsolen med alla Applications-behörigheter aktiverade och försök igen. Om det fortsätter att hända kanske ditt SmartThings-konto inte har åtkomst till den här funktionen."
   },
   "samsung_washer_current_job_state": {
     "airWash": "Lufttvätt",

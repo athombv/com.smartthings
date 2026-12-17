@@ -1,6 +1,8 @@
 {
   "errors": {
-    "offline": "Urządzenie offline"
+    "offline": "Urządzenie offline",
+    "pair_unauthorized": "SmartThings nie zaakceptował tego tokena. Utwórz nowy token w konsoli SmartThings z włączonymi wszystkimi uprawnieniami Applications i wklej go tutaj.",
+    "pair_forbidden": "SmartThings nie pozwolił temu tokenowi skonfigurować połączenia. Utwórz nowy token w konsoli SmartThings z włączonymi wszystkimi uprawnieniami Applications i spróbuj ponownie. Jeśli problem będzie się powtarzał, Twoje konto SmartThings może nie mieć dostępu do tej funkcji."
   },
   "samsung_washer_current_job_state": {
     "airWash": "Pranie powietrzem",

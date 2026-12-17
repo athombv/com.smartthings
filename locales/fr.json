@@ -1,6 +1,8 @@
 {
   "errors": {
-    "offline": "Appareil hors ligne"
+    "offline": "Appareil hors ligne",
+    "pair_unauthorized": "SmartThings n'a pas accepté ce jeton. Créez un nouveau jeton dans la console SmartThings avec toutes les autorisations Applications activées, puis collez-le ici.",
+    "pair_forbidden": "SmartThings n'a pas autorisé ce jeton à configurer la connexion. Créez un nouveau jeton dans la console SmartThings avec toutes les autorisations Applications activées, puis réessayez. Si le problème persiste, votre compte SmartThings n'a peut-être pas accès à cette fonctionnalité."
   },
   "samsung_washer_current_job_state": {
     "airWash": "Lavage à l'air",
