@@ -85,8 +85,5 @@
   },
   "4.0.1": {
     "en": "Switched from Server-Sent Events to Webhooks."
-  },
-  "4.0.2": {
-    "en": "Fixed connecting a new SmartThings account, and added clearer messages when SmartThings rejects the access token."
   }
 }
